@@ -20,7 +20,8 @@ export const apiSlice = createSlice({
   name: 'apis',
   initialState: {
     // port: 'http://localhost:3001', // node
-    port: 'http://127.0.0.1:8000', // python
+    // port: 'http://127.0.0.1:8000', // python
+    port: process.env.REACT_APP_API_URL || 'http://127.0.0.1:8000',
   }
 })
 
